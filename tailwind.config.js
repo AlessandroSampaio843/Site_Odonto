@@ -1,12 +1,8 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: ["./app/**/*.{js,jsx,ts,tsx}", "./components/**/*.{js,jsx,ts,tsx}"],
+  content: ["./app/**/*.{js,jsx,ts,tsx,mdx}", "./components/**/*.{js,jsx,ts,tsx,mdx}"],
   theme: {
-    extend: {
-      boxShadow: {
-        soft: "0 20px 60px rgba(120, 80, 50, 0.12)",
-      },
-    },
+    extend: {},
   },
   plugins: [],
 };
